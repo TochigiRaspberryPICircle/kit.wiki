@@ -5,7 +5,7 @@
 
 ### プログラムコード
 
-```python:face-detect.py
+```python
 from SimpleCV import Camera, Display
 from time import sleep
 
