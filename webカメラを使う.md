@@ -19,7 +19,9 @@ while not screen.isDone():
         for face in faces:
             print "Face at: " + str(face.coordinates())
     else:
-        print "No faces detected." frame.save(myDisplay)
+        print "No faces detected."
 
+    frame.save(myDisplay)
     sleep(.1)
+
 ```
