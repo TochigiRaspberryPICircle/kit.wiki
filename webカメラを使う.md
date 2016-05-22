@@ -5,9 +5,4 @@
 
 ### プログラムコード
 
-`
-require ...
-
-
-loop
-`
+`require ...`
