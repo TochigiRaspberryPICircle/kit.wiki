@@ -1,3 +1,3 @@
 * pi_piperをインストールする
 
-> gem install pi_piper
+> sudo gem install pi_piper
