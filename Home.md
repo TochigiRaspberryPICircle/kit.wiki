@@ -1,7 +1,7 @@
 # Welcome to the kit wiki!
 
 ## 次回の勉強会
-2016/6/19
+2016/7/31
 
 ## list
 * [[webカメラを使う]]
