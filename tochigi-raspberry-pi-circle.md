@@ -1,4 +1,6 @@
 # Welcome to the kit wiki!
+http://torpc.connpass.com
+
 
 ## 次回の勉強会
 2016/7/31
