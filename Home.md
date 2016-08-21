@@ -3,7 +3,7 @@
 * http://torpc.connpass.com
 
 # Next
-* 2016/08/21(Sun) 15:00-
+* 2016/09/25(Sun) 15:00-
 
 # book
 * [[つぎの本]]
