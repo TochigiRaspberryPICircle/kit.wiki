@@ -18,7 +18,7 @@
 * [[サーボモーターを動かす]]
 * [[SandBox]]... 自由に編集していいですよ。試し書きページ
 * [[Python入門]]
-* [[赤外線リモコン参考情報]]
+* https://github.com/TochigiRaspberryPICircle/kit/wiki/%C2%A0赤外線リモコン参考情報
 
 # Member Memo
 * [[yonezawamemo]]
