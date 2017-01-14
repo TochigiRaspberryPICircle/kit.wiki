@@ -10,5 +10,5 @@
 * macでもう一度、やってみる
 
 ## やったこと
-
-
+* XcodeのCommand Line Tooln
+  * https://developer.apple.com/download/more/
