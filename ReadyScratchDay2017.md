@@ -24,4 +24,9 @@
 
    brew install https://gist.githubusercontent.com/ymmtmdk/5b15f2b06aef5549eb5a/raw/ebf4c9758b1f772f0f6073e7b2bdbb5e9665ee74/libsge.rb
 
+* smalruby ダウンロード
+* gem install bundler
+* bundle install
+   * error!
+   * 次のコマンドで解決  gem update --system
 
