@@ -5,3 +5,6 @@
 
 #イベントにむけて
 * [[ReadyScratchDay2017]]
+
+#airplay 
+* http://dounokouno.com/2014/03/02/raspberry-pi-airplay02/
