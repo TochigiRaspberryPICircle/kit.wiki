@@ -29,4 +29,5 @@
 * bundle install
    * error!
    * 次のコマンドで解決  gem update --system
+* うまくいかなかったー。
 
