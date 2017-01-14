@@ -12,3 +12,4 @@
 ## やったこと
 * XcodeのCommand Line Toolのインストール方法が変わってた。siteからDLするようになった。
   * https://developer.apple.com/download/more/
+* rbenvのインストール
