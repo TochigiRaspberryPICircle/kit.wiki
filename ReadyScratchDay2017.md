@@ -10,5 +10,5 @@
 * macでもう一度、やってみる
 
 ## やったこと
-* XcodeのCommand Line Tooln
+* XcodeのCommand Line Toolのインストール方法が変わってた。siteからDLするようになった。
   * https://developer.apple.com/download/more/
