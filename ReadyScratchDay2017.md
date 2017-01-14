@@ -17,4 +17,11 @@
 * rbenvのインストール
 * SDLのインストール
 
-    brew install sdl sdl_image sdl_mixer sdl_ttf https://gist.github.com/mitmul/5410467/raw/c4fa716635e951b61f489726976b10f00dd41306/sge.rb
+    brew install sdl sdl_image sdl_mixer sdl_ttf 
+
+* libSGEのインストール
+   * http://qiita.com/ymmtmdk/items/bf5d4208a438431a72db
+
+   brew install https://gist.githubusercontent.com/ymmtmdk/5b15f2b06aef5549eb5a/raw/ebf4c9758b1f772f0f6073e7b2bdbb5e9665ee74/libsge.rb
+
+
