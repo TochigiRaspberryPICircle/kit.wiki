@@ -29,3 +29,8 @@
    * error!
    * 次のコマンドで解決  gem update --system
 * うまくいかなかったー。
+
+
+## ラズパイでやってみる
+
+https://docs.google.com/document/d/1USIWn9YUdRqiquAgOXx_tkWhrZA48brqxZ-HmVFX_Kg/mobilebasic
