@@ -7,7 +7,9 @@
 #やったこと
 1.avahi-daemonのインストール
 
-   ```sudo apt-get install avahi-daemon``` 
+```
+   sudo apt-get install avahi-daemon
+``` 
 
 2.host名つける
 
