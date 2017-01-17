@@ -13,29 +13,34 @@
 
 2.host名つける
 
+``` 
    $ sudo vi /etc/hostname
+   hogehoge #好きな名前
+``` 
 
 3./etc/hostsを編集
 
 ```
    $ sudo vi /etc/hosts
-   127.0.0.1  hostnameでつけた名前
+   127.0.0.1  hogehoge #hostnameでつけた名前
 ```
 
 4.avahiサービスを作成
 
-  `$ sudo cp /etc/avahi/services/udisks.service /etc/avahi/services/ssh.service`
-  `$ sudo vi /etc/avahi/services/ssh.service`
-  `<?xml version="1.0" standalone='no'?><!--*-nxml-*-->`
-  `<!DOCTYPE service-group SYSTEM "avahi-service.dtd"> `
-  `                                                    `
-  `<!-- This file is part of udisks -->                `
-  `                                                    `
-  `<service-group>                                     `
-  `  <name replace-wildcards="yes">%h</name>           `
-  `              `
-  `  <service>                                         `
-  `    <type>_ssh._tcp</type>                          `
-  `    <port>22</port> `
-  `  </service>        `
-  `</service-group>    `
+```
+   $ sudo cp /etc/avahi/services/udisks.service /etc/avahi/services/ssh.service
+   $ sudo vi /etc/avahi/services/ssh.service
+   <?xml version="1.0" standalone='no'?><!--*-nxml-*-->
+   <!DOCTYPE service-group SYSTEM "avahi-service.dtd"> 
+                                                       
+   <!-- This file is part of udisks -->                
+                                                       
+   <service-group>                                     
+     <name replace-wildcards="yes">%h</name>           
+                 
+     <service>                                         
+       <type>_ssh._tcp</type>                          
+       <port>22</port> 
+     </service>       
+   </service-group>   
+```
