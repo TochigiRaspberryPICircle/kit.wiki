@@ -8,3 +8,10 @@
 
 #airplay 
 * http://dounokouno.com/2014/03/02/raspberry-pi-airplay02/
+* http://qiita.com/kinpira/items/75513eaab6eed19da9a3
+
+
+#hostnameでアクセスしたい
+* [[YnzwRspiNameAccess]]
+
+
