@@ -15,8 +15,10 @@
 
 3./etc/hostsを編集
 
+```
    $ sudo vi /etc/hosts
    127.0.0.1  hostnameでつけた名前
+```
 
 4.avahiサービスを作成
 
