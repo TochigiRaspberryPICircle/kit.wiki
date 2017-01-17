@@ -1,3 +1,5 @@
+同一ネットワークなら名前でアクセスしたいー
+
 # 参考
 * http://dounokouno.com/2014/03/02/raspberry-pi-airplay02/
 
