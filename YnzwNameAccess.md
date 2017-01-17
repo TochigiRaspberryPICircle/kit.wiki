@@ -44,3 +44,16 @@
      </service>       
    </service-group>   
 ```
+
+5.avahi-daemon再起動
+
+```
+    sudo /etc/init.d/avahi-daemon restart
+```
+
+6. 再起動
+```
+    sudo reboot
+```
+
+
