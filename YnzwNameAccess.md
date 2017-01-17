@@ -7,16 +7,16 @@
 #やったこと
 1.avahi-daemonのインストール
 
-  `sudo apt-get install avahi-daemon` 
+   sudo apt-get install avahi-daemon 
 
 2.host名つける
 
-  `$ sudo vi /etc/hostname`
+   $ sudo vi /etc/hostname
 
 3./etc/hostsを編集
 
-  ``$ sudo vi /etc/hosts``
-   ``127.0.0.1  hostnameでつけた名前``
+   $ sudo vi /etc/hosts
+   127.0.0.1  hostnameでつけた名前
 
 4.avahiサービスを作成
 
