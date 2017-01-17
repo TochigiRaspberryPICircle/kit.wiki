@@ -2,7 +2,7 @@
 * http://dounokouno.com/2014/03/02/raspberry-pi-airplay02/
 
 # 前提
-* tightvncがインストール済み
+* sshが設定済み
 
 #やったこと
 1.avahi-daemonのインストール
@@ -52,9 +52,13 @@
 ```
 
 6. 再起動
+
 ```
     sudo reboot
 ```
 
-7.
+7.完成
 
+```
+    ssh -X -p 22 pi@hogehoge.local
+```
