@@ -1,15 +1,26 @@
-# Scratch X RaspberryPI
+#いつ
+
+#どんなことする
+
+#開催までのスケジュール
+
+#用意すること
+
+
+# contents
+## Scratch X RaspberryPI
 * https://www.raspberrypi.org/learning/robot-antenna/
 
-## やったこと
+
+### やったこと
 
 
-# Smalruby
+## Smalruby
 * https://github.com/smalruby/smalruby-book
 * windowsならすんなり動いた...
 * macでもう一度、やってみる
 
-## やったこと
+### やったこと
 * homebrewがちゃんとできてなかった
    sudo chown -R $(whoami):admin /usr/local
 * XcodeのCommand Line Toolのインストール方法が変わってた。siteからDLするようになった。
