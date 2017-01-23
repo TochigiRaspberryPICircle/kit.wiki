@@ -23,3 +23,4 @@
 
 # Member Memo
 * [[yonezawamemo]]
+* [[memo_kujirai]]
