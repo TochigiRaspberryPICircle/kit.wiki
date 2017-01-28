@@ -1,6 +1,6 @@
 * 結構めんどそうだった。。。
 * その前に音声で話すところからかも？
-- http://deviceplus.jp/hobby/raspberrypi_entry_020/
+  *  http://deviceplus.jp/hobby/raspberrypi_entry_020/
 
 # 準備するもの
 
