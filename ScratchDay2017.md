@@ -27,4 +27,4 @@ Scratchに限らず、IoTに限らず、自分の興味あること、やって�
 # 概要
 
 # 案件
-- https://github.com/TochigiRaspberryPICircle/kit/issues/1
+- #1
