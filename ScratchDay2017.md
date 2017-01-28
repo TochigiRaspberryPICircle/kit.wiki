@@ -5,3 +5,5 @@
 # スケジュール
 # 概要
 
+# 案件
+- https://github.com/TochigiRaspberryPICircle/kit/issues/1
