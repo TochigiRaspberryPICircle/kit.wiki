@@ -5,6 +5,7 @@
 * 用意すること
 
 # contents
+* [[Scratch X RaspberryPI]]
 ## Scratch X RaspberryPI
 * https://www.raspberrypi.org/learning/robot-antenna/
 * https://www.raspberrypi.org/learning/robot-antenna/requirements/software/
