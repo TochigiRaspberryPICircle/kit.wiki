@@ -1,3 +1,6 @@
+# Todo
+* PI上のScratchを使って、Lチカさせてみる
+
 # 始めるメモ
 
 * https://www.raspberrypi.org/learning/robot-antenna/
