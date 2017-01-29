@@ -9,6 +9,8 @@
 * https://www.raspberrypi.org/learning/robot-antenna/
 * https://www.raspberrypi.org/learning/robot-antenna/requirements/software/
 * http://deviceplus.jp/hobby/raspberrypi_entry_010/
+* ScratchGPIOっていうソフトもあるらしい
+  * http://simplesi.net/scratchgpio/scratch-raspberrypi-gpio/
 
 ### やったこと
 
