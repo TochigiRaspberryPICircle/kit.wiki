@@ -7,7 +7,7 @@
 # contents
 ## Scratch X RaspberryPI
 * https://www.raspberrypi.org/learning/robot-antenna/
-
+* http://deviceplus.jp/hobby/raspberrypi_entry_010/
 
 ### やったこと
 
