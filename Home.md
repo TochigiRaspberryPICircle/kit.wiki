@@ -13,6 +13,7 @@
 * [[つぎの本]]
 
 # List
+* [[fritzing]] ... 配線図を書こう！
 * GPIO : http://pinout.xyz
 * [[webカメラを使う]]
 * [[部屋の明るさを測る]]
