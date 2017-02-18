@@ -2,7 +2,8 @@
 * PI上のScratchを使って、Lチカさせてみる
 
 # 始めるメモ
-
+* Lチカの復習
+  * http://deviceplus.jp/hobby/raspberrypi_entry_009/
 * https://www.raspberrypi.org/learning/robot-antenna/
 * https://www.raspberrypi.org/learning/robot-antenna/requirements/software/
 * ScratchGPIOっていうソフトもあるらしい
