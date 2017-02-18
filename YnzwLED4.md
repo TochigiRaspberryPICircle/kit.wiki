@@ -3,7 +3,8 @@
   *  http://deviceplus.jp/hobby/raspberrypi_entry_020/
 
 # 準備するもの
-
+* 27または47オームの抵抗　4本
+* ジャンパケーブル オスxメス 12本
 
 # URL
 * https://raspberrylife.wordpress.com/2013/11/28/dynamic-led/
