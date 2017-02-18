@@ -13,6 +13,13 @@
 * XcodeのCommand Line Toolのインストール方法が変わってた。siteからDLするようになった。
   * https://developer.apple.com/download/more/
 * rbenvのインストール
+
+```
+   $ brew install rbenv ruby-build
+   //.bash_profileを設定する
+   $ rbenv install 2.2.6
+```
+
 * SDLのインストール
 
 ```
@@ -39,4 +46,3 @@
 
 ## ラズパイでやってみる
 * https://docs.google.com/document/d/1USIWn9YUdRqiquAgOXx_tkWhrZA48brqxZ-HmVFX_Kg/mobilebasic
-
