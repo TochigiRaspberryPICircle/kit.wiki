@@ -22,3 +22,6 @@
 
 # 日本語喋らせてみる
 * [[YnzwSpeak]]
+
+# そろそろつかってないカメラを有効活用したい
+* http://tnamao.hatenablog.com/entry/2015/12/16/121959
