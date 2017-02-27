@@ -24,6 +24,7 @@
 * [[サーボモーターを動かす]]
 * [[Python入門]]
 * [[赤外線リモコン参考情報]]
+* [[LCDで遊ぶ]]
 
 # Member Memo
 * [[yonezawamemo]]
