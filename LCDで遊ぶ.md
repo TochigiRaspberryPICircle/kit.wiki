@@ -5,4 +5,4 @@
 * http://blogs.zealot.co.jp/archives/530
 
 # はんだ付けについて
-* 後で書く #issue6
+* 後で書く [[#6]]
