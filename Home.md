@@ -30,6 +30,7 @@
 * [[赤外線リモコン参考情報]]
 * [[LCDで遊ぶ]]
 
-# Member Memo
-* [[yonezawamemo]]
+# Member Page
+* Memoとかに使ってくださいね 👍 
+* [[yonezawa]]
 * [[memo_kujirai]]
