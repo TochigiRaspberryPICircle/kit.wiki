@@ -32,5 +32,6 @@
 
 # Member Page
 * Memoとかに使ってくださいね 👍 
+* [[Member]]
 * [[yonezawa]]
 * [[memo_kujirai]]
