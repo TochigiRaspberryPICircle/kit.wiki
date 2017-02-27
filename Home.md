@@ -5,6 +5,10 @@
 # Event
 * [[ScratchDay2017]]
 
+#オンラインショップ
+* http://akizukidenshi.com/catalog/top.aspx
+* https://www.switch-science.com
+
 # Sandbox
 * [[SandBox]]... 自由に編集していいですよ。試し書きページ
 * 画像を貼りたいときはこう！ http://akiyoko.hatenablog.jp/entry/2016/08/30/051708
