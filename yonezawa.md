@@ -28,3 +28,4 @@
 
 # プレゼンの用意するのに
 * http://qiita.com/qt6hy/items/a8213db72462c1c46ae9
+* http://makotow.github.io/blog/2013/08/17/presentation-using-reveal-dot-js/#section-6
