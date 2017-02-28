@@ -10,6 +10,8 @@
   * http://simplesi.net/scratchgpio/scratch-raspberrypi-gpio/
   * http://deviceplus.jp/hobby/raspberrypi_entry_010/
 
+***
+
 # タクトスイッチをつなげる
 * 配線図は後で作る
 
