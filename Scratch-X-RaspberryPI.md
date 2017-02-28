@@ -14,7 +14,7 @@
 
 # タクトスイッチをつなげる
 
-/Users/yonezawa/Desktop/sharememo/tctswitch.jpg
+![tctswitch](https://cloud.githubusercontent.com/assets/555286/23407795/f90c13fc-fe08-11e6-9ca1-597e9ffecb4a.jpg)
 
 ## memo
 * GPIO24を使った
