@@ -13,12 +13,12 @@
 ***
 
 # タクトスイッチをつなげる
-* 配線図は後で作る
+
+/Users/yonezawa/Desktop/sharememo/tctswitch.jpg
 
 ## memo
 * GPIO24を使った
 * はじめに"config24in"
 * 値を取るには、”調べる”→”センサー”を使う
   * gpio24の値を比較することで処理をおこなうことができる
-
 
