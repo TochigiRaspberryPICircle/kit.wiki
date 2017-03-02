@@ -25,6 +25,7 @@
 
 # そろそろつかってないカメラを有効活用したい
 * http://tnamao.hatenablog.com/entry/2015/12/16/121959
+* http://qiita.com/cigalecigales/items/470e81c78cf3ef350b0c
 
 # プレゼンの用意するのに
 * http://qiita.com/qt6hy/items/a8213db72462c1c46ae9
