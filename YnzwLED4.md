@@ -9,3 +9,6 @@
 # URL
 * https://raspberrylife.wordpress.com/2013/11/28/dynamic-led/
 * https://sakura87.net/archives/1580
+
+#電子回路について
+* http://startelc.com/index.html
