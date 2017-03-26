@@ -12,3 +12,6 @@
 
 #電子回路について
 * http://startelc.com/index.html
+
+* アノードコモンについて
+- http://jsdiy.web.fc2.com/avr_tiny2313_7segbd_1/
