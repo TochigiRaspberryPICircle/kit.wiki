@@ -14,7 +14,7 @@
 * http://startelc.com/index.html
 
 * アノードコモンについて
-- http://jsdiy.web.fc2.com/avr_tiny2313_7segbd_1/
+  * http://jsdiy.web.fc2.com/avr_tiny2313_7segbd_1/
 
 * 用意するトランジスタ
-- http://akizukidenshi.com/catalog/g/gI-06734/
+  * http://akizukidenshi.com/catalog/g/gI-06734/
