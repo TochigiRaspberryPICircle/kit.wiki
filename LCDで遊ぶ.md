@@ -34,3 +34,6 @@ while 1:
 ```
 参考URL<br>
 http://www.hiramine.com/physicalcomputing/raspberrypi/rpigpio_lcd.html
+
+### 他にもこういうのもあったよ。
+* http://raspi.seesaa.net/archives/201505-1.html
