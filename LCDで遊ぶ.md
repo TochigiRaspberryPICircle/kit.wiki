@@ -10,6 +10,7 @@
 * 後で書く https://github.com/TochigiRaspberryPICircle/kit/issues/6
 
 # ソースコード
+```
 import RPi.GPIO as GPIO
 import time
 from liquidcrystal import LiquidCrystal
@@ -29,3 +30,5 @@ while 1:
 	lcd.write( str(counter) )
 	counter += 1
 	time.sleep(1.0)
+
+```
