@@ -8,3 +8,24 @@
 
 # はんだ付けについて
 * 後で書く https://github.com/TochigiRaspberryPICircle/kit/issues/6
+
+# ソースコード
+import RPi.GPIO as GPIO
+import time
+from liquidcrystal import LiquidCrystal
+
+GPIO.setwarnings(False)	# Suppress warnings
+
+# lcd = LiquidCrystal( 7, 8, 25, 24, 23, 18 )
+lcd = LiquidCrystal( 6, 5, 22, 27, 17, 4 )
+
+lcd.clear()
+lcd.setCursor( 0, 0 )
+lcd.write( "Hello World!" )
+
+counter = 1
+while 1:
+	lcd.setCursor( 0, 1 )
+	lcd.write( str(counter) )
+	counter += 1
+	time.sleep(1.0)
