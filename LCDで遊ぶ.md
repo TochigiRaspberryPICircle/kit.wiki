@@ -32,3 +32,5 @@ while 1:
 	time.sleep(1.0)
 
 ```
+参考URL<br>
+http://www.hiramine.com/physicalcomputing/raspberrypi/rpigpio_lcd.html
