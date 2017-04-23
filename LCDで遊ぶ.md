@@ -37,3 +37,4 @@ http://www.hiramine.com/physicalcomputing/raspberrypi/rpigpio_lcd.html
 
 ### 他にもこういうのもあったよ。
 * http://raspi.seesaa.net/archives/201505-1.html
+* https://github.com/Depaulicious/python-liquidcrystal
