@@ -31,9 +31,3 @@
 * [[LCDで遊ぶ]]
 * [[ロボット戦車]]
 * [[電気の勉強]]
-
-# Member Page
-* Memoとかに使ってくださいね 👍 
-* [[yonezawa]]
-* [[memo_kujirai]]
-* [[suganuma_memo]]
