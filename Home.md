@@ -14,7 +14,7 @@
 * 画像を貼りたいときはこう！ http://akiyoko.hatenablog.jp/entry/2016/08/30/051708
 
 # book
-* [[つぎの本]]
+* [[Books]]...勉強会で使っている本を載せていきます。
 
 # List
 * [[fritzing]] ... 配線図を書こう！
