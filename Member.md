@@ -1,4 +1,4 @@
-* Memoとかに使ってくださいね 👍 
+Memoとかに使ってくださいね 👍 
 
 * [[yonezawa]]
 * [[memo_kujirai]]
