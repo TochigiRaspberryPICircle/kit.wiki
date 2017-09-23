@@ -13,7 +13,6 @@
 * http://dounokouno.com/2014/03/02/raspberry-pi-airplay02/
 * http://qiita.com/kinpira/items/75513eaab6eed19da9a3
 
-
 #hostnameでアクセスしたい
 * [[YnzwNameAccess]]
 
@@ -22,6 +21,9 @@
 
 # 日本語喋らせてみる
 * [[YnzwSpeak]]
+
+# ネットワークの設定をちゃんとしたい
+* [[YnzwNetwork]]
 
 # そろそろつかってないカメラを有効活用したい
 * http://tnamao.hatenablog.com/entry/2015/12/16/121959
