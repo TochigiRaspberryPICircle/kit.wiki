@@ -2,6 +2,11 @@
 下記のURLからメンバー登録してください
 * http://torpc.connpass.com
 
+# 勉強会について
+* 2部構成
+* [[電気の勉強]]
+* [[ロボット戦車]]
+
 # Event
 * [[ScratchDay2017]]
 
