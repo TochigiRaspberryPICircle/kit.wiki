@@ -2,6 +2,10 @@
 下記のURLからメンバー登録してください
 * http://torpc.connpass.com
 
+# github
+* 入門
+   * http://www.atmarkit.co.jp/ait/series/3190/
+
 # 勉強会について
 * 2部構成でおこなっています。それぞれのページで進捗などを確認してください
   * [[電気の勉強]]
