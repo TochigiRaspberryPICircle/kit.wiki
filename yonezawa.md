@@ -1,7 +1,7 @@
 # Update
 
 
-
+* [[ラズパイでScratch2動かす]]
 
 # mruby
 * つかってみたい
