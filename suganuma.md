@@ -5,7 +5,7 @@
 　ラズパイマガジン　2016年6月号より
 　rasrobo.html
 
-<html>
+　<html>
     <head>
         <meta charset="UTF-8">
         <title>RasRoboコントローラー</title>
@@ -109,7 +109,7 @@
             }
         </style>
     </body>
-</html>
+　</html>
  以上
 
 　
