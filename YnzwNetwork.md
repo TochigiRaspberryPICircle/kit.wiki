@@ -10,10 +10,11 @@
 
 # あとで整理してかく
 
+```
    /etc/network/interfaces
    /etc/wpa_supplicant/wpa_supplicant.conf
 
    https://qiita.com/teao26/items/970a721b5351e4c9918c
    https://qiita.com/rukihena/items/7c0087b56ccfbc05c793
-
+```
 
