@@ -1,4 +1,4 @@
-# WebOPIとは？
+# WebIOPiとは？
 - WEBのインターフェースを介して、ラズパイを制御できるライブラリ
 - これを使うことで、インターネットを使って、GPIOを制御できる
 - 詳しくはここ http://webiopi.trouch.com
@@ -30,12 +30,27 @@ patch -p1 -i webiopi-pi2bplus.patch
 sudo ./setup.sh
 ```
 
-- 最後に質問がくるがyしか、ないよなぁ...
+- 最後に質問がくる。"n"を選ぶ。
 ```
 Do you want to access WebIOPi over Internet ? [y/n]
 ```
 
+- インストールが終わったのでダウンロードしたファイル、展開したファイルは消して良いです。
+
 # 設定と確認
+- systemdを使って、起動、終了をセットする（公式はinitを使っているので、まぁどちらでもなのかもね）
+-- 公式の方法でいくなら、こっち＞ http://webiopi.trouch.com/INSTALL.html
+- systemdで動かすための設定ファイルをダウンロードする
+```
+cd /etc/systemd/system/
+sudo wget https://raw.githubusercontent.com/doublebind/raspi/master/webiopi.service
+```
+- ホームディレクトリに移動して、WebIOPi
+
+
+
+
+
 
 
 # 参考ページ
