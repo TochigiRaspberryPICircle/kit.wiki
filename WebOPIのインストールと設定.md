@@ -1,0 +1,19 @@
+# WebOPIとは？
+- WEBのインターフェースを介して、ラズパイを制御できるライブラリ
+- これを使うことで、インターネットを使って、GPIOを制御できる
+- 詳しくはここ http://webiopi.trouch.com
+
+# インストール
+- まずはバイナリをダウンロード
+- 最後の更新は2015/02/10の"0.7.1"
+- Terminalを起動して、以下のコマンドを実行
+
+```
+wget https://sourceforge.net/projects/webiopi/files/WebIOPi-0.7.1.tar.gz
+```
+
+# 設定と確認
+
+
+# 参考ページ
+- http://www.hiramine.com/physicalcomputing/rctank_raspi3_wifi/07_implementation.html
