@@ -59,10 +59,18 @@ http://ラズパイマシンのIPアドレス:8000
 ```
 sudo systemctl stop webiopi
 ```
+- あとはポートとか、パスワードとか、設定しなおしてセキュリティっぽいのを気にしたらいいのかも。あとで書く
 
-
-
-
+# 自動起動の設定
+- ラズパイが起動したら、WebIOPiが起動していてほしいのでそういう風に設定する
+- ターミナルから以下のコマンドを実行
+```
+sudo systemctl enable webiopi
+```
+- もし自動起動をやめたくなったら、以下のコマンドを実行
+```
+sudo systemctl disable webiopi
+```
 
 # 参考ページ
 - http://www.hiramine.com/physicalcomputing/rctank_raspi3_wifi/07_implementation.html
