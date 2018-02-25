@@ -45,9 +45,20 @@ Do you want to access WebIOPi over Internet ? [y/n]
 cd /etc/systemd/system/
 sudo wget https://raw.githubusercontent.com/doublebind/raspi/master/webiopi.service
 ```
-- ホームディレクトリに移動して、WebIOPi
-
-
+- ホームディレクトリに移動して、WebIOPiを起動する
+- ターミナルで以下のコマンドを実行する
+```
+sudo systemctl start webiopi
+```
+- ブラウザを起動して、起動したマシンのIPアドレスの8000ポートにアクセス
+- IDは"webiopi" パスワードは"raspberry"
+```
+http://ラズパイマシンのIPアドレス:8000
+```
+- WebIOPiの終了はふたたびターミナルから以下のコマンドを実行する
+```
+sudo systemctl stop webiopi
+```
 
 
 
