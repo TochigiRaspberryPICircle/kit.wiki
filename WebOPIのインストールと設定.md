@@ -1,4 +1,4 @@
-``# WebOPIとは？
+# WebOPIとは？
 - WEBのインターフェースを介して、ラズパイを制御できるライブラリ
 - これを使うことで、インターネットを使って、GPIOを制御できる
 - 詳しくはここ http://webiopi.trouch.com
@@ -19,9 +19,16 @@ tar xvzf WebIOPi-0.7.1.tar.gz
 
 - フォルダーができているので移動して、移動後、修正パッチがあるのでダウンロードします
 
+```
+cd WebIOPi-0.7.1/
+wget https://raw.githubusercontent.com/doublebind/raspi/master/webiopi-pi2bplus.patch
+```
 
-
-
+- パッチをダウンロードできたら、パッチの適用と、WebOPIのインストールを行う
+```
+patch -p1 -i webiopi-pi2bplus.patch
+sudo ./setup.sh
+```
 # 設定と確認
 
 
