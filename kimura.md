@@ -6,8 +6,8 @@
 ### やること
 
 - [ ] [aiy.assistant PYTHON API REFERENCE](https://aiyprojects.withgoogle.com/voice#makers-guide-1-2--python-api-reference)のサンプルを作る
-  - [ ] [aiy.voicehat 🔘 ](https://github.com/google/aiyprojects-raspbian/blob/aiyprojects/src/aiy/voicehat.py)
-  - [ ] [aiy.audio 🔉 ](https://github.com/google/aiyprojects-raspbian/blob/aiyprojects/src/aiy/audio.py)
+  - [x] [aiy.voicehat 🔘 ](https://github.com/google/aiyprojects-raspbian/blob/aiyprojects/src/aiy/voicehat.py)
+  - [x] [aiy.audio 🔉 ](https://github.com/google/aiyprojects-raspbian/blob/aiyprojects/src/aiy/audio.py)
   - [ ] [aiy.cloudspeech 💬 ](https://github.com/google/aiyprojects-raspbian/blob/aiyprojects/src/aiy/audio.py)
 
 ###  aiy.voicehat
