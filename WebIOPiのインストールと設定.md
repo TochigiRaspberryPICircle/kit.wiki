@@ -39,7 +39,7 @@ Do you want to access WebIOPi over Internet ? [y/n]
 
 # 設定と確認
 - systemdを使って、起動、終了をセットする（公式はinitを使っているので、まぁどちらでもなのかもね）
--- 公式の方法でいくなら、こっち＞ http://webiopi.trouch.com/INSTALL.html
+  - 公式の方法でいくなら、こっち＞ http://webiopi.trouch.com/INSTALL.html
 - systemdで動かすための設定ファイルをダウンロードする
 ```
 cd /etc/systemd/system/
