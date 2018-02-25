@@ -4,3 +4,4 @@ Memoとかに使ってくださいね 👍
 * [[memo_kujirai]]
 * [[suganuma]]
 * [[takai]]
+* [[kimura]]
