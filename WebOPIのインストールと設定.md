@@ -29,6 +29,12 @@ wget https://raw.githubusercontent.com/doublebind/raspi/master/webiopi-pi2bplus.
 patch -p1 -i webiopi-pi2bplus.patch
 sudo ./setup.sh
 ```
+
+- 最後に質問がくるがyしか、ないよなぁ...
+```
+Do you want to access WebIOPi over Internet ? [y/n]
+```
+
 # 設定と確認
 
 
