@@ -16,3 +16,6 @@
 * [ラズパイ３とBlutoothスピーカーをBluetooth接続できた！](http://umesyurock0603.hatenablog.com/entry/2017/01/16/020633)
 * [Raspberry Pi Zero WでBluetoothスピーカーを鳴らす](https://qiita.com/mnishz/items/8d662f904df814b9e474)
 * [RaspberryPi Bluetoothスピーカーで音を出す方法](https://www.trifields.jp/how-to-sound-using-bluetooth-speaker-1981)
+
+## Watson TJBot
+[【３】マイク・スピーカーを使ってTJBOTと会話](https://qiita.com/Mitsu-Murakita/items/42342f9e63ac43e687fc)
