@@ -7,3 +7,6 @@
 
 ### Scratch2.0オフライン版で、GPIO制御
 * [Raspberry Pi　Scratch2.0オフライン版でＬチカ](https://will-be.fun/raspberrypi-gpio1)
+
+### スピーカー（有線）
+* [Raspberry Pi 2 をアンプ基板＋スピーカーのコンパクト構成でお喋りさせる](https://qiita.com/aviscaerulea/items/a50c40f0a9e397c1ec2f)
