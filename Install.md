@@ -5,6 +5,6 @@
 * SDカードをさす
 * terminal
 
-``
+`
 > diskutil list
-``
+`
