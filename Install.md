@@ -10,6 +10,7 @@
 ```
 
 * Unmountする
+
 ```
 > sudo diskutil unmountDisk /dev/{SDカードのdisk}
 ```
