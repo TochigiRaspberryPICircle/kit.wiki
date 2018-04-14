@@ -8,3 +8,8 @@
 ```
 > diskutil list
 ```
+
+* Unmountする
+```
+> sudo diskutil unmountDisk /dev/{SDカードが刺さっているdisk}
+```
