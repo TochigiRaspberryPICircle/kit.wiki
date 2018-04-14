@@ -3,7 +3,7 @@
 
 # macから
 * SDカードをさす
-* terminal
+* terminalを起動して、SDカードがあるdiskを確認しておく
 
 ```
 > diskutil list
