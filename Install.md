@@ -13,3 +13,7 @@
 ```
 > sudo diskutil unmountDisk /dev/{SDカードが刺さっているdisk}
 ```
+
+* rasbianをダウンロード
+   * https://www.raspberrypi.org/downloads/raspbian/
+
