@@ -11,9 +11,14 @@
 
 * Unmountする
 ```
-> sudo diskutil unmountDisk /dev/{SDカードが刺さっているdisk}
+> sudo diskutil unmountDisk /dev/{SDカードのdisk}
 ```
 
 * rasbianをダウンロード
    * https://www.raspberrypi.org/downloads/raspbian/
 
+* SDカードに書込み
+
+```
+> sudo dd bs=1m if=2018-03-13-raspbian-stretch.img of=/dev/{SDカードのdisk}
+```
