@@ -25,6 +25,9 @@
 # book
 * [[Books]]...勉強会で使っている本を載せていきます📕
 
+# install & update
+* [[Install]]... たまにしかやらないからメモ残しておこう
+
 # List
 * [[fritzing]] ... 配線図を書こう！
 * GPIO : http://pinout.xyz
