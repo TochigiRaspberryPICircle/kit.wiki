@@ -27,7 +27,7 @@
    127.0.0.1  hogehoge #hostnameでつけた名前
 ```
 
-4.avahiサービスを作成
+4.avahiサービスを作成(これはやらなくてもよくなったみたい)
 
 ```
    $ sudo cp /etc/avahi/services/udisks.service /etc/avahi/services/ssh.service
@@ -47,10 +47,15 @@
    </service-group>   
 ```
 
-5.avahi-daemon再起動
+5.avahi-daemon再起動（これも同様やらなくていいみたい）
 
 ```
     sudo /etc/init.d/avahi-daemon restart
+```
+
+5.1. avahi-daemonが起動しているか確認する
+```
+    service --status-all | grep avahi
 ```
 
 6. 再起動
