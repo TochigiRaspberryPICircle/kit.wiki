@@ -1,3 +1,7 @@
+# 参考カリキュラム
+
+https://projects.raspberrypi.org/en/projects/robot-antenna
+
 # 親子向けに行うプログラミングイベントについて
 
 * ラズベリーパイを使う
@@ -41,4 +45,3 @@
   
 
   
-
