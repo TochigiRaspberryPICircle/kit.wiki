@@ -25,8 +25,12 @@ https://projects.raspberrypi.org/en/projects/robot-antenna
   * GPIOの説明
   * LEDを直に光らせる
   * 抵抗を変えてみる
-  * ラクガキタイム
+  * ラクガキタイム(LEDを光らせる土台の紙)
+* 14:15 
+  * 休憩(10分)
+* 14:25
   * scratchの説明
+  * 簡単なプログラムを作ってみる
   * scratchでLチカ
 
 * 14：45
@@ -43,5 +47,15 @@ https://projects.raspberrypi.org/en/projects/robot-antenna
 
 * スタッフはこのあと振り返りと撤収
   
+
+# 用意するもの
+## 紙、ペン
+## ラズパイ 
+## モニター
+## キーボード / マウス
+## LED
+## 抵抗
+## ジャンパーワイヤー
+
 
   
