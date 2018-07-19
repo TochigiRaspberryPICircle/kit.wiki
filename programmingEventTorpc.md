@@ -51,9 +51,9 @@ https://projects.raspberrypi.org/en/projects/robot-antenna
 ***
 
 # 用意するもの
-- [ ]  紙、ペン
+- [x]  紙、ペン
   * ダイソーで買う（よねざわ）
-- [ ]  LED
+- [x]  LED
   * 3mmのLEDはたくさんある
   * 5mmの今度かってきます（よねざわ）
 - [ ]  抵抗
