@@ -2,6 +2,10 @@
 
 https://projects.raspberrypi.org/en/projects/robot-antenna
 
+# スタッフ用
+
+https://torpc.connpass.com/event/93290/
+
 # 親子向けに行うプログラミングイベントについて
 
 * ラズベリーパイを使う
@@ -76,9 +80,11 @@ https://projects.raspberrypi.org/en/projects/robot-antenna
 
 ### @akimach
 * Pi3B+ x 1台
-* PC用ディスプレイ x 3台以上
+* PC用ディスプレイ x 10台以上
 * マウス x 3台
 * キーボード x 3台
+* microSD：8GBx5枚
+* micro HDMI変換：2つ
 
 ### @fleg949
 * Pi3 x 1台
@@ -86,3 +92,9 @@ https://projects.raspberrypi.org/en/projects/robot-antenna
 * マウス x 3台
 * キーボード x 2台（ただし、一つは英字です。）
  
+### @vestige
+* Pi3 x 1
+* Pi2B+ x 1
+* モニター
+* マウス x 1
+* キーボード x 1
