@@ -76,9 +76,12 @@ https://torpc.connpass.com/event/93290/
 
 ## 借り物 
 ### @kotatuneco
-* Pi3 x 2台
+* Pi3 x 3台
 * Pi3B+ x 1台
+* Pi3B+ (or Pi3)  x 1台
 * PC用ディスプレイ x 2台
+* マウス x 2台
+* キーボード x 2台
 
 ### @akimach
 * Pi3B+ x 1台
