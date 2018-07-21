@@ -60,6 +60,15 @@ https://torpc.connpass.com/event/93290/
 # memo
 * よねざわさんは、ラズパイ をうごかす
 * GPIO21
+* micro sd cardにいれるOS
+  * https://www.raspberrypi.org/downloads/raspbian/
+  * RASPBIAN STRETCH WITH DESKTOP
+  * Image with desktop based on Debian Stretch
+  * Version:June 2018
+  * Release date:2018-06-27
+  * Kernel version:4.14
+  * Release notes:Link
+** 
 
 # 用意するもの
 - [ ] 電源タップ
