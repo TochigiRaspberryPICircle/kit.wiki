@@ -85,6 +85,9 @@ https://torpc.connpass.com/event/93290/
 * Piは3または3B+だけにしたほうがいい？
 
 ## 借り物 
+* USBと電源ケーブル
+* SDカードはそのままでもいいか？
+
 ### @kotatuneco
 * Pi3 x 3台
 * Pi3B+ x 1台
