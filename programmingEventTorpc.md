@@ -74,7 +74,9 @@ https://torpc.connpass.com/event/93290/
   * Release notes:Link
 ** 
 
-# 用意するもの
+# 用意するもの？
+- [ ] お菓子とか、飲み物
+
 - [ ] SDカード 8G
 
 - [ ] HDMIのケーブル
