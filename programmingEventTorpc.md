@@ -57,6 +57,9 @@ https://torpc.connpass.com/event/93290/
   
 
 ***
+# memo
+* よねざわさんは、ラズパイ をうごかす
+
 
 # 用意するもの
 - [ ] 電源タップ
