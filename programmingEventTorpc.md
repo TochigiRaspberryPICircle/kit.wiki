@@ -127,6 +127,6 @@ https://torpc.connpass.com/event/93290/
 ### @vestige
 * Pi3 x 1(菅沼さんから)
 * USBのケーブル(たくさんある)
-* 4つのUSBついた電源が1つ
-* FIRE TV用のUSB電源 x 1
+* 4つのUSBついた電源 x 2
+* FIRE TV用のUSB電源 x 2
 * HDMIのケーブル x 3
