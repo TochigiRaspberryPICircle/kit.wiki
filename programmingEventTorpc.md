@@ -72,6 +72,38 @@ https://torpc.connpass.com/event/93290/
   * Release date:2018-06-27
   * Kernel version:4.14
   * Release notes:Link
+* <ラズパイの設定>
+  * HDMIケーブル、キーボード、マウスを接続する
+  * 電源を投入し、初回起動を行う。
+  * ---
+  * "Set Countory"にて以下を設定する
+  *  "Countory"=>"Japan"
+  *  "Language"=>"Japanese"
+  *  "Timezone"=>"Tokyo"
+  * "Password"にて以下を設定する
+  *  =>"raspberry"
+  * "WiFi Network"は"Skip"する
+  * "Check For Updates"は"Skip"する
+  * "Reboot"を実施する
+  * 再起動
+  * ==>日本語で起動することを確認する
+  * ---
+  * "Raspberry Piの設定"->"システム"->"オーバースキャン"=>"無効"
+  * 再起動
+  * ==>画面エリアがフルで起動することを確認する
+  * ---
+* <スクラッチ2の設定>
+  * 言語設定：
+  *  スタートアップの"プログラミング"->"Scratch2"を起動する
+  *  スクラッチロゴ横にて、言語設定を"にほんご"に設定する
+  *  ==>項目がひらがなの日本語になることを確認する
+  * ---
+  * GPIO：
+  *  "スクリプト"タブの"そのた"を選択する
+  *  "かくちょうきのうをついか"を選択する
+  *  "Pi GPIO"を選択し、"OK"を選択する
+  *  ==>GPIO制御用ブロックが表示されることを確認する
+  * ---
 ** 
 
 # 用意するもの？
