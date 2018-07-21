@@ -59,7 +59,7 @@ https://torpc.connpass.com/event/93290/
 ***
 # memo
 * よねざわさんは、ラズパイ をうごかす
-
+* GPIO21
 
 # 用意するもの
 - [ ] 電源タップ
