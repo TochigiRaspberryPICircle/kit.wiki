@@ -169,3 +169,6 @@ https://torpc.connpass.com/event/93290/
 
 ### @那須ラボから
 * Pi3 x 3台
+
+### @rohatodenirou
+* HDMIのケーブル x 2
