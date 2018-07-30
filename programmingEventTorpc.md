@@ -60,7 +60,6 @@ https://torpc.connpass.com/event/93290/
 * スタッフはこのあと振り返りと撤収
   
 
-***
 # memo
 * よねざわさんは、ラズパイ をうごかす
 * GPIO21
@@ -104,7 +103,6 @@ https://torpc.connpass.com/event/93290/
   *  "Pi GPIO"を選択し、"OK"を選択する
   *  ==>GPIO制御用ブロックが表示されることを確認する
   * ---
-** 
 
 # 用意するもの？
 - [ ] お菓子とか、飲み物
