@@ -168,7 +168,7 @@ https://torpc.connpass.com/event/93290/
 * HDMIのケーブル x 3
 
 ### @naominix
-* Pi3 x 3台
+* Pi3 x 3台 電源あり SDカードなし
 
 ### @rohatodenirou
 * HDMIのケーブル x 2
