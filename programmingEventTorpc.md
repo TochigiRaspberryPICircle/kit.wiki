@@ -167,7 +167,7 @@ https://torpc.connpass.com/event/93290/
 * FIRE TV用のUSB電源 x 2
 * HDMIのケーブル x 3
 
-### @那須ラボから
+### @naominix
 * Pi3 x 3台
 
 ### @rohatodenirou
