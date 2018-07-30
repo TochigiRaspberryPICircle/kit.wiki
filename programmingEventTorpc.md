@@ -143,12 +143,13 @@ https://torpc.connpass.com/event/93290/
 * その他の人たちのは予備機としておさえておく。
 
 ### @kotatuneco
-* Pi3 x 3台
-* Pi3B+ x 1台
-* Pi3B+ (or Pi3)  x 1台
+* Pi3 x 3台（各電源あり）
+* Pi3B+ x 1台（電源あり）
+* Pi3B+ (or Pi3)  x 1台（電源あり）
 * PC用ディスプレイ x 2台
 * マウス x 2台
 * キーボード x 2台
+* HDMIケーブル x 3本(HDMI2HDMI x2, HDMI2DVIx1)
 
 ### @akimach
 * Pi3B+ x 1台
