@@ -158,7 +158,8 @@ https://torpc.connpass.com/event/93290/
 * PC用ディスプレイ x 2台
 * マウス x 3台
 * キーボード x 2台（ただし、一つは英字です。）
- 
+* HDMIのケーブル x 2
+
 ### @vestige
 * Pi3 x 1(菅沼さんから)
 * USBのケーブル(たくさんある)
