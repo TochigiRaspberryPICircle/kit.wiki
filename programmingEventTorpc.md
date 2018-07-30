@@ -172,3 +172,4 @@ https://torpc.connpass.com/event/93290/
 
 ### @rohatodenirou
 * HDMIのケーブル x 2
+* ラズパイ用の電源 x 2
