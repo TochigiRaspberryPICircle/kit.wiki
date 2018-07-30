@@ -165,3 +165,6 @@ https://torpc.connpass.com/event/93290/
 * 4つのUSBついた電源 x 2
 * FIRE TV用のUSB電源 x 2
 * HDMIのケーブル x 3
+
+### 那須ラボから
+* Pi3 x 3台
