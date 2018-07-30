@@ -104,6 +104,10 @@ https://torpc.connpass.com/event/93290/
   *  ==>GPIO制御用ブロックが表示されることを確認する
   * ---
 
+# レイアウト
+
+https://github.com/TochigiRaspberryPICircle/kit/issues/33#issuecomment-408877635
+
 # 用意するもの？
 - [ ] お菓子とか、飲み物
 
