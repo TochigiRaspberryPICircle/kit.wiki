@@ -6,6 +6,8 @@ https://projects.raspberrypi.org/en/projects/robot-antenna
 
 https://torpc.connpass.com/event/93290/
 
+https://ppu.connpass.com
+
 # 親子向けに行うプログラミングイベントについて
 
 * ラズベリーパイを使う
