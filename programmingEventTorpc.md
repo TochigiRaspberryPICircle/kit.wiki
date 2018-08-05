@@ -8,6 +8,12 @@ https://torpc.connpass.com/event/93290/
 
 https://ppu.connpass.com
 
+# sample Scratch
+
+- https://scratch.mit.edu/projects/237022181/
+- https://scratch.mit.edu/projects/237012531/
+
+
 # 親子向けに行うプログラミングイベントについて
 
 * ラズベリーパイを使う
