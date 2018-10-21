@@ -2,6 +2,10 @@
 
    https://homemadegarbage.com/mac-raspi3-vnc
 
+## インストール
+```
+$ sudo apt-get install tightvncserver
+```
 
 ## アンインストール
 ```
