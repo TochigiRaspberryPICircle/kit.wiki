@@ -1,5 +1,6 @@
 # 通知のいろいろ
-#42 ラズパイからスマホ、スマホからラズパイ
+ラズパイからスマホ、スマホからラズパイ
+ https://github.com/TochigiRaspberryPICircle/kit/issues/42
 
 # 用意するもの
 * 携帯(iPhone or Android)
@@ -13,4 +14,3 @@
 ## 実験１
 
 ## 実験2
-
