@@ -1,7 +1,6 @@
 Memoとかに使ってくださいね 👍 
 
 * [[yonezawa]]
-* [[memo_kujirai]]
 * [[suganuma]]
 * [[takai]]
 * [[kimura]]
@@ -9,3 +8,4 @@ Memoとかに使ってくださいね 👍
 * [[aoki]]
 * [[fujiwara]]
 * [[takata]]
+* [[memo_kujirai]]
