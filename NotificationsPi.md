@@ -36,8 +36,9 @@
 
 ### 通知するプログラム
 - ラズパイにプログラム(python)を書いて実験する
+- コードは以下にコミットしました
 
+   https://github.com/TochigiRaspberryPICircle/kit/blob/master/notification/hello_nt.py
 
 ## 実験2
-
 
