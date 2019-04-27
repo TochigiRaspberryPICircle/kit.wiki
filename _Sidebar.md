@@ -1,4 +1,5 @@
 * [HOME](https://github.com/TochigiRaspberryPICircle/kit/wiki)
+* [[NotificationsPi]]
 * [[programmingEventTorpc]]
 * [[Member]]
 
