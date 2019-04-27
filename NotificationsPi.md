@@ -1,3 +1,5 @@
+# 参考URL
+- https://qiita.com/minatomirai21/items/4c4e777b43ede1e42900
 # 通知のいろいろ
 ラズパイからスマホ、スマホからラズパイ
 - https://github.com/TochigiRaspberryPICircle/kit/issues/42
@@ -44,4 +46,3 @@
 ### MQTT
 * BeeBotteを使う
 * https://beebotte.com/home
-
