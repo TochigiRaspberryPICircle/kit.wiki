@@ -46,3 +46,7 @@
 ### MQTT
 * BeeBotteを使う
 * https://beebotte.com/home
+
+=== nodered
+
+   node-red-pi --max-old-space-size=256
