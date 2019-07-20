@@ -9,3 +9,4 @@ Memoとかに使ってくださいね 👍
 * [[fujiwara]]
 * [[takata]]
 * [[memo_kujirai]]
+* [[tatekun]]
