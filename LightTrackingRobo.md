@@ -74,7 +74,6 @@
   - http://akizukidenshi.com/catalog/g/gI-08973/
 
 - コンデンサー（２つ　10μ ⇨ 0.1μ、47μ  積層セラミックコンデンサー　/ 電解コンデンサー ）
-  - http://akizukidenshi.com/catalog/g/gP-03116/
 　- http://akizukidenshi.com/catalog/g/gP-03120/
 　- http://akizukidenshi.com/catalog/g/gP-00090/
 
