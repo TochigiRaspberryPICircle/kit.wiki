@@ -94,3 +94,5 @@
 - モーター部分
 - センサー部分
 ー ラズパイへの転用（回路を減らす）
+
+- [回路図](https://drive.google.com/file/d/1cM-9Ot7ZFN00WveUTa2AXylPrZhr_PAd/view?usp=sharing)
