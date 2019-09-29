@@ -9,13 +9,13 @@
 - ⭐️タイヤ １セット
   - https://www.tamiya.com/japan/products/70096/index.html
 
-- キャスター（４mm）
+- ⭐️キャスター（４mm）
   - https://www.tamiya.com/japan/products/70144/index.html
 
-- ダブルギアボックス
+- ⭐️ダブルギアボックス
    - https://www.tamiya.com/japan/products/70168/index.html
 
-- ユニバーサルプレート
+- ⭐️ユニバーサルプレート
    - https://www.tamiya.com/japan/products/70098/index.html
 
 - セラミックコンデンサー x 10（0.1μ）
@@ -31,22 +31,22 @@
 - 光センサー（フォトダイオード / CDS）
    - http://akizukidenshi.com/catalog/g/gI-05886/
 
-- AND x 1 (74HC08)
+- ⭐️AND x 1 (74HC08)
   - http://akizukidenshi.com/catalog/g/gI-14059/
 
-- OR (74HC32)
+- ⭐️OR (74HC32)
   - http://akizukidenshi.com/catalog/g/gI-12877/
 
-- NOT (74HC04)
+- ⭐️NOT (74HC04)
   - http://akizukidenshi.com/catalog/g/gI-14058/
 
 - トランジスタ x 3 (2SC1815)
   - http://akizukidenshi.com/catalog/g/gI-04268/
 
-- ICソケット(14pin) x 3
+- ⭐️ICソケット(14pin) x 3
   - http://akizukidenshi.com/catalog/g/gP-00006/
 
-- 半固定抵抗(10kΩ) x 3 (フォトセンサーの調整に)
+- ⭐️半固定抵抗(10kΩ) x 3 (フォトセンサーの調整に)
   - http://akizukidenshi.com/catalog/g/gP-03277/
 
 - ユニバーサル基盤 x 3
