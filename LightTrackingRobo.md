@@ -6,7 +6,7 @@
 
 # 用意するものリスト
 ## ロボ
-- タイヤ １セット
+- ⭐️タイヤ １セット
   - https://www.tamiya.com/japan/products/70096/index.html
 
 - キャスター（４mm）
