@@ -27,8 +27,9 @@
 - スペーサー 
 
 ## 回路
-- モータードライバー(TA791P) x 2
-  - http://akizukidenshi.com/catalog/g/gI-02001/   
+- モータードライバー(TA7291P) x 2
+  - http://akizukidenshi.com/catalog/g/gI-02001/   ←秋月取り扱い終了
+  - https://www.sengoku.co.jp/mod/sgk_cart/detail.php?code=55HW-6SGX ←せんごくネット通販
 
 - 光センサー（フォトダイオード / CDS）
    - http://akizukidenshi.com/catalog/g/gI-05886/
