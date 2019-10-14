@@ -1,4 +1,6 @@
 # Update
+* [[はじめにやりそうなことのメモ]]
+
 * [[NotificationsPi]] ...通知系のことをまとめる
 * [[programmingEventTorpc]]
 * [[addNewRaspi]]...新しく買ったらやること
