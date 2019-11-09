@@ -136,6 +136,96 @@ Chapter2 - KiCad作業の流れを参照のこと
 
 ### セクション4: A hands-on tour of KiCad with a simple project: Layout
 
+- 概要
+- 本セクションの成果物
+  - .
+- 各節のポイント
+  - 30. 0185 - Pcbnew introduction
+    - Pcbnewの使い方とか
+  - 31. 0190 - The UI and the Layout Sheet
+    - Pcbnewのレイアウト
+  - 32. 0210 - Left toolbar
+    - .
+  - 33. 0215 - Top toolbar
+    - .
+  - 34. 0220 - Import the Netlist
+    - ネットリストのインポート(虫アイコンの左)
+      - 0170 - Eeschema top toolbar Netlist fileで作成したものをロード
+      - インポートすると、LEDと抵抗のフットプリントが配置される
+  - 35. 0230 - Design Rules Check
+    - DRCコントロールを実行し、確認する(虫アイコン)
+      - 実行すると接続されていないとなる
+      - →接続されていないから
+      - 次の節で接続する
+  - 36. 0245 - Right toolbar and wiring
+    - つなげたあとに、DRCでエラーが消える
+    - どのレイヤーで接続しているか意識すること
+      - 別レイヤー時は、Viaをいれる必要がある
+      - 今回は、F.Cuでつなぐ
+  - 37. 0250 - Standard mode and the Net highlighter
+    - Net highlighterにて、どこが接続されているかを強調できる
+  - 38. 0260 - Add footprint
+    - 電源供給用に部品を追加する
+    - ショートカット - oにて、Choose Footprint
+      - ブラウザ経由で選択する
+      - TerminalBlock - TerminalBlock_bornier-2を選択する
+    - はまりどころ
+      - TerminalBlockとLEDを接続しようとしてもできない
+      - 以下の手順が必要
+        - design rule checksをオフ(left barの一番上のアイコン)
+        - メニューバー - legacy tool set.を選択する
+        - この状態でショートカット - xにて、接続操作を行う
+        - 接続後、design rule checksをオン
+        - 接続後、mordern ruleをオン
+    - ここまでの成果物
+      - ![sec4_38_0260_add_footprint_1](https://user-images.githubusercontent.com/13715724/68531903-df81ff00-035a-11ea-8bf0-bcd0d16cd576.PNG)
+      - ![sec4_38_0260_add_footprint_2](https://user-images.githubusercontent.com/13715724/68531905-e1e45900-035a-11ea-850b-2615a20e4758.PNG)
+  - 39. 0275 - Edge cut
+    - .
+  - 40. 0276 - Mounting holes
+    - .
+  - 41. 0277 - Copper fill zone
+    - .
+  - 42. 0280 - Graphics
+    - .
+  - 43. 0285 - Text
+    - .
+  - 44. 0290 - Status bar
+    - .
+  - 45. 0295 - Layers manager
+    - .
+  - 46. 0305 - The File menu
+    - .
+  - 47. 0310 - The Edit menu
+    - .
+  - 48. 0315 - The View menu
+    - .
+  - 49. 0325 - The View menu Design Rules Editor
+    - .
+  - 50. 0330 - The View menu Layers Setup
+    - .
+  - 51. 0340 - The Place menu
+    - .
+  - 52. 0345 - The Route menu and Differential pairs
+    - .
+  - 53. 0350 - The Route menu and the Interactive Router
+    - .
+  - 54. 0355 - The Inspect menu and Design Rules Checker
+    - .
+  - 55. 0360a - Tools menu and Netlist
+    - .
+  - 56. 0360b - Tools menu and Update PCB from Schematic
+    - .
+  - 57. 0360c - Tools menu and Update Footprints from Library
+    - .
+  - 58. 0360d - Tools menu and Set Layer Pairs
+    - .
+  - 59. 0365 - Preferences menu Environment Variables and Footprint Libraries
+    - .
+  - 60. 0370 - Preferences menu General Settings, Display Options
+    - .
+  - 61. 0380 - The Help menu and Documentation
+    - .
 
 
 ### セクション5: Design principles and basic concepts
