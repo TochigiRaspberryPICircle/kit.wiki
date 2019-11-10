@@ -217,13 +217,16 @@ Chapter2 - KiCad作業の流れを参照のこと
         - 0260 - Add footprintにて、ruleをoffにして接続する部分があるとだめ
         - この部分がない状態で、fillすると意図した塗りつぶしがされる
   - 42. 0280 - Graphics
-    - .
+    - F.SilkSで表面のシルク、B.SilkSで裏面のシルク
+    - FootPrintのところから、ひな形のシルクをいれることができる
   - 43. 0285 - Text
-    - .
+    - テキスト追加から、シルクにテキストを入れることができる
   - 44. 0290 - Status bar
-    - .
+    - ノギスで長さをはかる
+    - |<-N->|で長さをみる
   - 45. 0295 - Layers manager
-    - .
+    - Layers managerで必要なところだけの表示
+    - 色変えたり
   - 46. 0305 - The File menu
     - .
   - 47. 0310 - The Edit menu
