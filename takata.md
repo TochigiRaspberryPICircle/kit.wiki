@@ -181,11 +181,37 @@ Chapter2 - KiCad作業の流れを参照のこと
       - ![sec4_38_0260_add_footprint_1](https://user-images.githubusercontent.com/13715724/68531903-df81ff00-035a-11ea-8bf0-bcd0d16cd576.PNG)
       - ![sec4_38_0260_add_footprint_2](https://user-images.githubusercontent.com/13715724/68531905-e1e45900-035a-11ea-850b-2615a20e4758.PNG)
   - 39. 0275 - Edge cut
-    - .
+    - 図形ライン追加で、区切る
+      - ラインで区切ったところが、成果物の範囲となる（基板小さくできる）
+    - 円を追加で、穴をあけることができる
+      - マウント用に使いたときに
+    - 円弧を追加で、基板のエッジをまるくすることができる
+    - ![sec4_39_0275_Edge_cut](https://user-images.githubusercontent.com/13715724/68536348-b716f680-0394-11ea-9569-9b5436bd5f4f.PNG)
   - 40. 0276 - Mounting holes
-    - .
+    - 左側は、円の追加から実施
+    - 右側は、フットプリントの追加から実施
+   	  - MountingHoleを選択する
+   	    - MountingHole_2.5mm_Padを選択
+   	    - MountingHole_2.5mm_Padを配置する
+   	  - MountingHoleのプロパティを出す
+   	    - サイズを5mm -> 2.5mmに変更する
+   	    - pad部分の表面エリアがへる
+    - 円の追加とフットプリントの追加の比較
+   	  - 円は、穴の部分もpadなし
+   	  - フットプリントは、穴の部分にpadあり
+    - ![sec4_40_0276_Mounting_holes](https://user-images.githubusercontent.com/13715724/68536480-cbf48980-0396-11ea-8111-73fd255b5b53.PNG)
   - 41. 0277 - Copper fill zone
-    - .
+    - 選択できない場合、gridを細かくする
+    - 塗りつぶしゾーンを追加を選択する
+      - はまりどころ
+        - このとき、F.Cuを選択していないと設定できない
+        - レイヤーを意識すること
+      - LayerをF.cuを選択する
+      - +5Vを選択（回路図上の5V wireと同じ）
+    - うまくいかない
+      - 塗りつぶされない
+      - 指定をB.Cuなら塗りつぶされる
+      - 時間がかかりそうなので、いったん中断
   - 42. 0280 - Graphics
     - .
   - 43. 0285 - Text
