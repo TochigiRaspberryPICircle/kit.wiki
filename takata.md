@@ -269,11 +269,21 @@ Chapter2 - KiCad作業の流れを参照のこと
 
 ### セクション5: Design principles and basic concepts
 
-
+- 日本語できいたほうがはやそうなので、スキップ
 
 ### セクション6: Additional design considerations
 
-
+- 77. 0475 - Schematic design workflow
+  - 改めて、回路設計のワークフロー 
+- 78. 0520 - PCB layout workflow
+  - 改めて、PCB design process
+  - DRCは、Design Rules Checkの略
+- 79. 0570 - Shape and size
+  - マウントできるようにみたいな話
+- 80. 0575 - Layers
+  - 何層の基盤を作るか？という話
+- 81. 0580 - Traces
+  - 0.15mm以下だと、マニファクチャでけられる場合あり
 
 ### セクション7: Project 1: Design a simple breadboard power supply PCB
 
