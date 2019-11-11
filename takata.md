@@ -286,24 +286,181 @@ Chapter2 - KiCad作業の流れを参照のこと
   - 0.15mm以下だと、マニファクチャでけられる場合あり
 
 ### セクション7: Project 1: Design a simple breadboard power supply PCB
-
-
+- 82. 0610 - Introduction
+  - .
+- 83. 0615 - Project introduction
+  - .
+- 84. Did you download your free ebook?
+  - .
+- 85. 0620 - Project 1 parts
+  - .
+- 86. 0625 - Project 1 Schematic
+  - .
+- 87. 0627 - What you will learn
+  - .
+- 88. 0630 - Project 1 repository
+  - .
+- 89. 0635 - Schematic design with Eeschema
+  - .
+- 90. 0640 - Schematic design step 1 - Setup
+  - .
+- 91. 0645 - Schematic design step 2 - Symbols
+  - .
+- 92. 0650a - Schematic design Step 3 - Arrange, Annotate
+  - .
+- 93. 0650b - Schematic design Step 3 - Associate
+  - .
+- 94. 0655 - Schematic design Step 4 - Wiring
+  - .
+- 95. 0660 - Schematic design Step 5 and 6 - Nets and Electrical Rules Check
+  - .
+- 96. 0670 - Schematic design Step 7 - Comments
+  - .
+- 97. 0675 - Schematic design Step 8 - Netlist
+  - .
+- 98. 0685 - Layout design Step 1 - Setup
+  - .
+- 99. 0690 - Layout design Step 2 - Outline and constraints
+  - .
+- 100. 0695 - Layout design Step 3 - Place components
+  - .
+- 101. 0700 - Layout design Step 4 - Route
+  - .
+- 102. 0705 - Layout design Step 5 - Copper fills
+  - .
+- 103. 0710 - Layout design Step 6 - Silkscreen
+  - .
+- 104. 0715 - Layout design Step 7 - Design Rules Check
+  - .
+- 105. 0720 - Layout design Step 8 - Manufacture
+  - .
 
 ### セクション8: Project 2: Design a small Raspberry Pi HAT
 
 
+- 106. 0730 - Introduction
+  - .
+- 107. 0735 - List of parts
+  - .
+- 108. 0740 - Learning outcomes
+  - .
+- 109. 0745 - Project repository
+  - .
+- 110. 0755 - Schematic design Step 1 - Setup
+  - .
+- 111. 0760 - Schematic design Step 2 - Symbols
+  - .
+- 112. 0765 - Schematic design Step 3 - Arrange Annotate Associate
+  - .
+- 113. 0770 - Schematic design Step 4 - Wiring
+  - .
+- 114. 0775 - Schematic design Step 5 & 6 - Nets & ERC
+  - .
+- 115. 0785 - Schematic design Step 7 & 8 - Comments & Netlist
+  - .
+- 116. 0800 - Layout design Step 1 - Setup
+  - .
+- 117. 0805a - Layout design Step 2 & 3 - Outline and placement Part 1
+  - .
+- 118. 0805b - Layout design Step 2 & 3 - Outline and placement Part 2
+  - .
+- 119. 0815a - Layout design Step 4 - Routing
+  - .
+- 120. 0815b - Layout design Step 4 - Wiring
+  - .
+- 121. 0820 - Layout design Step 5 - Copper fills
+  - .
+- 122. 0825a - Layout design Step 6 & 7 - Silkscreen and DRC
+  - .
+- 123. 0825b - Layout design Step 6 & 7 - Correct the header error
+  - .
+- 124. 0825c - Layout design Step 6 & 7 - Complete silkscreen
+  - .
+- 125. 0835 - Layout design Step 8 - Manufacturing
+  - .
 
 ### セクション9: Project 3: Arduino clone with build-in 512K EEPROM and clock
 
-
+- 126. 0840 - Introduction
+  - .
+- 127. 0850 - Git repository
+  - .
+- 128. 0860 - Schematic design Step 1 - Setup
+  - .
+- 129. 0865a - Schematic design Step 2 - Root sheet symbols
+  - .
+- 130. 0865b - Schematic design Step 2 - Connector sheet symbols
+  - .
+- 131. 0865c - Schematic design Step 2 - Import a schematic symbol library
+  - .
+- 132. 0865d - Schematic design Step 2 - Create custom symbol
+  - .
+- 133. 0865e - Schematic design Step 2 - Added missing crystals
+  - .
+- 134. 0870a - Schematic design Step 3 - Arrange and Annotate
+  - .
+- 135. 0870b - Schematic design Step 3 - Associate
+  - .
+- 136. 0870c - Schematic design Step 3 - Component values
+  - .
+- 137. 0875a - Schematic design Step 4 - Hierarchical labels and pins
+  - .
+- 138. 0875b - Schematic design Step 4 - Wiring the connectors sheet
+  - .
+- 139. 0875c - Schematic design Step 4 - Wiring the root sheet
+  - .
+- 140. 0885 - Schematic design Step 5 - Comments
+  - .
+- 141. 0890 - Schematic design Step 8 - Netlist
+  - .
+- 142. 0892 - Git checkout example
+  - .
+- 143. 0900 - Pcbnew setup
+  - .
+- 144. 0905a - Steps 2 and 3 - 1st version of placement
+  - .
+- 145. 0905b - Steps 2 and 3 - 2nd version of placement
+  - .
+- 146. 0907 - Install FreeRouting
+  - .
+- 147. 0915 - Routing in 2 layers
+  - .
+- 148. 0920 - Routing in 4 layers
+  - .
+- 149. 0930 - Copper fill
+  - .
+- 150. 0935 - Silkscreen
+  - .
+- 151. 0945 - Manufacture
+  - .
 
 ### セクション10: Recipes
 
-
+- 152. 0955a - How to install a third party symbol library
+  - .
+- 153. 0955b - How to install a third party footprint library
+  - .
+- 154. 1005 - How to create a custom graphic
+  - .
+- 155. 1045a - How to create a custom footprint Introduction
+  - .
+- 156. 1045b - How to create a custom footprint Step 1 Fabrication Layer
+  - .
+- 157. 1045c - How to create a custom footprint Step 2 Pads
+  - .
+- 158. 1045d - How to create a custom footprint Step 3 Courtyard
+  - .
+- 159. 1045e - How to create a custom footprint Step 4 Silkscreen & conclusion
+  - .
+- 160. 1135 - How to install 3D shapes
+  - .
 
 ### セクション11: Conclusion
 
-
+- 161. Congratulations!
+  - .
+- 162. KiCad Like a Pro 2e (ebook) and other courses from - Tech Explorations
+  - .
 
 
 
