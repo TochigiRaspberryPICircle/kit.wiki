@@ -216,6 +216,12 @@ Chapter2 - KiCad作業の流れを参照のこと
       - 塗りつぶされないトリガーが分かった
         - 0260 - Add footprintにて、ruleをoffにして接続する部分があるとだめ
         - この部分がない状態で、fillすると意図した塗りつぶしがされる
+    - うまくいかない3
+      - 原因わかった - Padに対し、ネットリストの定義を割り当てる必要あり
+        - Pad上のプロパティにて、+5V, GNDを設定する
+        - これで解決。↓
+        - ![sec4_41_027_copper_fill_zone_1](https://user-images.githubusercontent.com/13715724/68592844-5d6b1500-04d7-11ea-9fda-03ea57e400ef.PNG)
+        - ![sec4_41_027_copper_fill_zone_2](https://user-images.githubusercontent.com/13715724/68592849-5fcd6f00-04d7-11ea-8e17-92c469403e94.PNG)
   - 42. 0280 - Graphics
     - F.SilkSで表面のシルク、B.SilkSで裏面のシルク
     - FootPrintのところから、ひな形のシルクをいれることができる
