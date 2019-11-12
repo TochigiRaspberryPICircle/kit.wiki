@@ -303,13 +303,36 @@ Chapter2 - KiCad作業の流れを参照のこと
 - 89. 0635 - Schematic design with Eeschema
   - .
 - 90. 0640 - Schematic design step 1 - Setup
-  - .
+  - ページ設定とgrid幅
+    - grid幅は、UIが異なるため、設定できず
 - 91. 0645 - Schematic design step 2 - Symbols
-  - .
+  - 必要な部品を追加
 - 92. 0650a - Schematic design Step 3 - Arrange, Annotate
-  - .
+  - 回路図に合わせて配置し、annotate。
 - 93. 0650b - Schematic design Step 3 - Associate
-  - .
+  - 部品を寸法および3D上で確認する
+    - 部品を選択し、プロパティ
+    - フットプリントのところをクリック
+    - アイコンをクリック
+    - ライブラリブラウザ起動
+    - 寸法、3Dビューアで確認
+  - フットプリントがない場合（Barrtl_Jack_Switch)
+    - ライブラリブラウザ起動
+    - Connector_BarreJack->BarreJack CUI_PJ-102AH_Horizontal
+    - ダブルクリックで選択し、定数が変わることを確認
+    - ライブラリブラウザ起動
+  - 回路図シンボルへPCBフットプリントを関連を選択（虫の右のアイコン）
+    - 各部品のフットプリントのアサインを確認
+    - Capacitorを選ぶ
+      - C1 -> Capacitor_THT : No70
+      - ![sec7_93_0650b_Schematic_design_step3_1](https://user-images.githubusercontent.com/13715724/68673135-6242ce00-0596-11ea-9114-cc29a51e1a01.PNG)
+    - その他の部品も選択する
+    - digikeyのみ注意
+      - digikeyのデバイスは、githubより取ってくる必要あり
+        - https://github.com/Digi-Key/digikey-kicad-library
+        - importの仕方は、下記を参照のこと
+          - https://forum.digikey.com/t/importing-the-digi-key-kicad-library-into-kicad-5-0-0/4075
+    - ![sec7_93_0650b_Schematic_design_step3_2](https://user-images.githubusercontent.com/13715724/68679369-15192900-05a3-11ea-9297-4a41a776dd83.PNG)
 - 94. 0655 - Schematic design Step 4 - Wiring
   - .
 - 95. 0660 - Schematic design Step 5 and 6 - Nets and Electrical Rules Check
