@@ -334,13 +334,14 @@ Chapter2 - KiCad作業の流れを参照のこと
           - https://forum.digikey.com/t/importing-the-digi-key-kicad-library-into-kicad-5-0-0/4075
     - ![sec7_93_0650b_Schematic_design_step3_2](https://user-images.githubusercontent.com/13715724/68679369-15192900-05a3-11ea-9297-4a41a776dd83.PNG)
 - 94. 0655 - Schematic design Step 4 - Wiring
-  - .
+  - 基本的につなぐだけ
+  - ネットを同じにすれば、物理的につながっていなくても大丈夫
 - 95. 0660 - Schematic design Step 5 and 6 - Nets and Electrical Rules Check
-  - .
+  - 詰まるとこなし
 - 96. 0670 - Schematic design Step 7 - Comments
-  - .
+  - 詰まるとこなし
 - 97. 0675 - Schematic design Step 8 - Netlist
-  - .
+  - 詰まるとこなし
 - 98. 0685 - Layout design Step 1 - Setup
   - .
 - 99. 0690 - Layout design Step 2 - Outline and constraints
