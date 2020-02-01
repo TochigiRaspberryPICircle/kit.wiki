@@ -105,3 +105,7 @@
 <img width="568" alt="スクリーンショット 2019-09-29 16 12 52" src="https://user-images.githubusercontent.com/555286/65828294-4a5c0700-e2d4-11e9-9789-6e338f593b59.png">
 
 <img width="740" alt="スクリーンショット 2019-09-29 16 13 23" src="https://user-images.githubusercontent.com/555286/65828299-4c25ca80-e2d4-11e9-87c4-218335e8300d.png">
+
+# 光センサー部
+
+<img width="631" alt="スクリーンショット 2020-01-28 22 16 09" src="https://user-images.githubusercontent.com/555286/73585751-85bb4c00-44e7-11ea-8601-399290675b1d.png">
