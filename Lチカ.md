@@ -118,4 +118,15 @@ if __name__ == "__main__":
 
 # ブザー
 
+## pigpioのインストール
+
+```
+$ sudo apt update
+$ sudo apt upgrade
+$ sudo apt install pigpio python3-pigpio
+$ sudo systemctl enable pigpiod.service    # ラズパイ再起動時に pigpiod を自動的に起動させます
+$ sudo systemctl start pigpiod             # いますぐ pigpiod を起動
+```
+
+
 https://github.com/kotaproj/supportPiJig/wiki/020_%E3%82%B5%E3%83%B3%E3%83%97%E3%83%AB%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0#anchor_beep
