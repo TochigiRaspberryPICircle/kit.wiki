@@ -15,10 +15,13 @@
   * [アームクローラー](https://www.amazon.co.jp/タミヤ-楽しい工作シリーズ-No-228-アームクローラー工作セット-2chリモコンタイプ/dp/B0765XH643/ref=sr_1_1?__mk_ja_JP=カタカナ&crid=145FHNQVKP9YY&dchild=1&keywords=タミヤ+アームクローラー&qid=1601189532&sprefix=tamiya+アーム%2Caps%2C331&sr=8-1)
   * [カムプログラムロボット](https://www.amazon.co.jp/タミヤ-楽しい工作シリーズ-No-227-カムプログラムロボット-工作セット/dp/B073S47B11/ref=sr_1_12?__mk_ja_JP=カタカナ&dchild=1&keywords=Tamiya+ロボ&qid=1601196542&sr=8-12)
 
-* [モータードライバー](https://akizukidenshi.com/catalog/g/gK-09848/)
-https://akizukidenshi.com/catalog/g/gK-09848/
+* [モータードライバーAE-DRV8835-S](https://akizukidenshi.com/catalog/g/gK-09848/)
+* ラズパイ3B+ 以上
+
 
 ## インストールしておくもの
+
+
 
 
 ## HATに組み込むもの
