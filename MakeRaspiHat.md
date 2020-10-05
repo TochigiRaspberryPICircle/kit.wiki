@@ -22,6 +22,7 @@
 ## インストールしておくもの
 * KiCad
   * https://github.com/kotaproj/-Hands-on_ElectronicWork/wiki/KiCadハンズオン資料
+* freerouting
 
 ## HATに組み込むもの
 * LED
