@@ -20,9 +20,8 @@
 
 
 ## インストールしておくもの
-
-
-
+* KiCad
+  * https://github.com/kotaproj/-Hands-on_ElectronicWork/wiki/KiCadハンズオン資料
 
 ## HATに組み込むもの
 * LED
