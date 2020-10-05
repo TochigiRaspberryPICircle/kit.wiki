@@ -20,11 +20,13 @@
 
 
 ## インストールしておくもの
-* KiCad
-  * https://github.com/kotaproj/-Hands-on_ElectronicWork/wiki/KiCadハンズオン資料
-* freerouting
+* KiCad(https://kicad-pcb.org/download/)
+* freerouting(https://github.com/freerouting/freerouting/releases)
 
 ## HATに組み込むもの
 * LED
 * モータードライバー
+
+## ハンズオン
+* https://github.com/kotaproj/-Hands-on_ElectronicWork/wiki/KiCadハンズオン資料
 
