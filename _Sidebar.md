@@ -9,3 +9,4 @@
 * [電気の勉強](https://github.com/TochigiRaspberryPICircle/kit/wiki/電気の勉強)
 * [光源追跡ロボ](https://github.com/TochigiRaspberryPICircle/kit/wiki/LightTrackingRobo)
 * [HAT作り](https://github.com/TochigiRaspberryPICircle/kit/wiki/MakeRaspiHat)
+* [[Raspberry Piで学ぶコンピュータアーキテクチャを読む]]
