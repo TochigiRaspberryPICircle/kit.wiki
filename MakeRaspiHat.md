@@ -30,3 +30,15 @@
 ## ハンズオン
 * https://github.com/kotaproj/-Hands-on_ElectronicWork/wiki/KiCadハンズオン資料
 
+## のせたいもの
+### 必要なモノ
+* モータードライバー
+* モーター用の電源コネクタ
+* モーター用の信号コネクタ 
+* GPIOコネクタ
+
+
+
+
+### ほかに
+
