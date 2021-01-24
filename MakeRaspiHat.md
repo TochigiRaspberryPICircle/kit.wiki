@@ -45,3 +45,9 @@
 * LEDを2個（抵抗）
 * カメラ用の穴
 * 圧電素子（音）
+
+## 参照
+* kotaproj
+  * https://github.com/kotaproj/supportPiMotor/wiki
+  * https://github.com/kotaproj/supportPiMotor/wiki/015_部品表
+* NSカムロボ部 | https://na-s.jp/camrobo.html
