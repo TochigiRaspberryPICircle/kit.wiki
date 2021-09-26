@@ -57,3 +57,38 @@
 
 ![](https://i.gyazo.com/d0326000049561ca0389fa96f497c391.png)
 
+
+# 2021.09.26 ラズパイ会
+
+## メモ
+
+- USBスイッチ
+  - https://www.at-mall.com/products/usb-switch
+- Tinkercad - 回路シミュレータ
+  - スイッチング回路のシミュレーションは可能かも
+
+
+## 次回
+
+- USBスイッチを経由し、LEDの点灯
+
+## 参考メモ
+
+```python
+import sys
+
+DEVICE = """/dev/input/by-id/usb-413d_2107-event-mouse"""
+dev = InputDevice(DEVICE)
+dic = my_dev_dict[detect_key]["dic"]
+
+while True:
+
+    # wait for keypad command
+    r, w, x = select([dev], [], [])
+
+    # read keypad        
+    for event in dev.read():
+        if event.type==1 and event.value==1:
+            print(event)
+```
+
