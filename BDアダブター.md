@@ -91,4 +91,19 @@ while True:
         if event.type==1 and event.value==1:
             print(event)
 ```
+改造後のコード
+```python
+from evdev import InputDevice
+import sys
 
+DEVICE = """/dev/input/by-id/usb-SEM_USB_Keyboard-event-kbd"""
+dev = InputDevice(DEVICE)
+
+while True:
+
+    # wait for keypad command
+    for event in dev.read_loop():
+        print("Hello")
+        if event.type==1 and event.value==1:
+            print(event)
+```
