@@ -108,8 +108,8 @@ while True:
             print(event)
 ```
 
-連動
-```
+連動バージョン
+```python
 from evdev import InputDevice
 import sys
 from gpiozero import LED
