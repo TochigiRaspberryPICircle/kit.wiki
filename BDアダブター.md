@@ -107,3 +107,34 @@ while True:
         if event.type==1 and event.value==1:
             print(event)
 ```
+
+連動
+```
+from evdev import InputDevice
+import sys
+from gpiozero import LED
+from gpiozero.pins.pigpio import PiGPIOFactory
+
+DEVICE = """/dev/input/by-id/usb-SEM_USB_Keyboard-event-kbd"""
+dev = InputDevice(DEVICE)
+
+# 各ピンをLED設定
+PIN_LED = 20
+
+factory = PiGPIOFactory()
+led = LED(PIN_LED, pin_factory=PiGPIOFactory())
+
+while True:
+
+    # wait for keypad command
+    for event in dev.read_loop():
+        # print("Hello")
+        if event.type==1 and event.value==1:
+            print(event)
+            if event.code == 30:
+                # power on
+                led.on()
+            elif event.code == 31:
+                # power off
+                led.off()
+```
