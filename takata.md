@@ -11,7 +11,7 @@
 
 - CADツール
   - KiCad - 無償で使えるCADソフト
-    - http://www.kicad-pcb.org/
+    - https://www.kicad.org/
     - http://kicad.jp/translate/getting_started_in_kicad.pdf
 - OS
   - Windows10 64bit
