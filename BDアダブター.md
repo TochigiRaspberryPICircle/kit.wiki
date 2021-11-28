@@ -138,3 +138,8 @@ while True:
                 # power off
                 led.off()
 ```
+
+
+=== MOSFET
+- https://www.shindengen.co.jp/products/semi/column/basic/mosfet/mosfet.html
+- https://www.alldatasheet.com/view.jsp?Searchword=20N06
