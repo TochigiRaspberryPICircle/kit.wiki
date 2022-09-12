@@ -10,3 +10,4 @@
 * [光源追跡ロボ](https://github.com/TochigiRaspberryPICircle/kit/wiki/LightTrackingRobo)
 * [HAT作り](https://github.com/TochigiRaspberryPICircle/kit/wiki/MakeRaspiHat)
 * [[Raspberry Piで学ぶコンピュータアーキテクチャを読む]]
+* [[体感ゲーム作り]]
