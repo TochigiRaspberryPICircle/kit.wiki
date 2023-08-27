@@ -2,7 +2,7 @@
 * [[NotificationsPi]]
 * [[programmingEventTorpc]]
 * [[Member]]
-
+* [[microbitEvent]]
 ***
 
 * [ロボット戦車](https://github.com/TochigiRaspberryPICircle/kit/wiki/ロボット戦車)
