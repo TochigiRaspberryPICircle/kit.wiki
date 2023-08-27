@@ -37,8 +37,11 @@
 * しょうじ
 
 # 使用するmicrobit
-* mameさんから
-
+* mameさんから(10台)
+* yonezawa
+* kawasaki
+* fujiwara
+* suganuma(2台)
 
 
 # もちもの
