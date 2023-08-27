@@ -55,4 +55,5 @@
 
 # 確認すること
 * microbitに直接ダウンロードするにはどうするの？
+  * https://tool-zukan.com/column/5971/
 
