@@ -51,7 +51,9 @@
 * 電池(単３)90個
 * ルーレット用の紙
 * はさみ
-
+* 定規、三角定規
+* 本(中内のいつもの本箱)
+* [micro:Maqueen](https://sanuki-tech.net/micro-bit/appendix-products/dfrobot-micro-maqueen/) (中内)
 
 ## 購入が必要なもの
 * USBケーブルが15本（8本はよねざわ用意できた）
