@@ -1,6 +1,8 @@
 # Join
 下記のURLからメンバー登録してください
 * http://torpc.connpass.com
+* https://discord.gg/w32g9Av
+
 
 # github
 * 入門
