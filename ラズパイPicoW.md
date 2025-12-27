@@ -2,7 +2,7 @@
 ラズパイPico WかんたんIoT電子工作レシピ
 * https://sozorablog.com/picowbook/
 
-# PicoW試せるー！
+# Pico試せるー！
 * https://wokwi.com/
 
 ## log
