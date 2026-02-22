@@ -5,6 +5,7 @@
 * [[microbitEvent]]
 ***
 
+* [ラズパイDrone](https://github.com/TochigiRaspberryPICircle/kit/wiki/ラズパイDrone)
 * [ラズパイPicoW](https://github.com/TochigiRaspberryPICircle/kit/wiki/ラズパイPicoW)
 * [ロボット戦車](https://github.com/TochigiRaspberryPICircle/kit/wiki/ロボット戦車)
 * [電気の勉強](https://github.com/TochigiRaspberryPICircle/kit/wiki/電気の勉強)
