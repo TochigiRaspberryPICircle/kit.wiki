@@ -2,7 +2,7 @@
 * 参考URL
    * https://cncparadise.blog.fc2.com/blog-entry-248.html
 
-### 購入リスト？
+## 購入リスト？
 * Body / モーター / プロペラ
   * https://acesse.one/smsUx
 * MPU-6050 (ジャイロとか)
