@@ -10,3 +10,4 @@ Memoとかに使ってくださいね 👍
 * [[takata]]
 * [[memo_kujirai]]
 * [[tatekun]]
+* [[syouji]]
