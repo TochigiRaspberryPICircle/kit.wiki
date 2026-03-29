@@ -11,11 +11,13 @@
   * https://akizukidenshi.com/catalog/g/g108768/
 * ダイオード(4個必要)
   * https://akizukidenshi.com/catalog/g/g100941/
+  * 50本で150円
 * バッテリー
 * LED
 * BMP280 デジタル気圧高度
   * 高さを知るのに必要だそうだ
   * https://amzn.asia/d/9Stdbls
+  * 10個で900円
 * コントローラー
 
 ## やってみたいこと
