@@ -9,6 +9,7 @@
   * https://l1nq.com/RdM9r
 * 高速スイッチングパワーMOSFET(4個必要)
   * https://akizukidenshi.com/catalog/g/g108768/
+　* 10 x 3pack 330円  
 * ダイオード(4個必要)
   * https://akizukidenshi.com/catalog/g/g100941/
   * 50本で150円
