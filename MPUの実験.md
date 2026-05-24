@@ -169,3 +169,91 @@ LED
 ↓
 プロペラ
 ```
+
+### LEDで実験
+
+```
+from machine import Pin,I2C,PWM
+import math
+import time
+
+MPU=0x68
+
+i2c=I2C(
+    0,
+    sda=Pin(4),
+    scl=Pin(5),
+    freq=400000
+)
+
+i2c.writeto_mem(MPU,0x6B,b'\x00')
+
+front=PWM(Pin(10))
+right=PWM(Pin(11))
+back=PWM(Pin(12))
+left=PWM(Pin(13))
+
+for led in [front,right,back,left]:
+    led.freq(1000)
+
+def set_led(pwm,value):
+
+    value=max(0,min(value,1))
+
+    pwm.duty_u16(
+        int(value*65535)
+    )
+
+def read_word(reg):
+
+    data=i2c.readfrom_mem(MPU,reg,2)
+
+    value=(data[0]<<8)|data[1]
+
+    if value>=32768:
+        value-=65536
+
+    return value
+
+while True:
+
+    ax=read_word(0x3B)/16384
+    ay=read_word(0x3D)/16384
+    az=read_word(0x3F)/16384
+
+    roll=math.atan2(
+        ay,
+        az
+    )*180/math.pi
+
+    pitch=math.atan2(
+        -ax,
+        (ay*ay+az*az)**0.5
+    )*180/math.pi
+
+    scale=30
+
+    set_led(
+        front,
+        max(0,pitch/scale)
+    )
+
+    set_led(
+        back,
+        max(0,-pitch/scale)
+    )
+
+    set_led(
+        right,
+        max(0,roll/scale)
+    )
+
+    set_led(
+        left,
+        max(0,-roll/scale)
+    )
+
+    time.sleep(0.05)
+
+```
+
