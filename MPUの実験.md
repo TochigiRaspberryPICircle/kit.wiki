@@ -1,6 +1,7 @@
 # Pico + MPU-6050 ドローン制御実験（LED版）
 
 ## checklist
+- [ ] mameさんのコード https://gist.github.com/mame-n/001ce4f8efb16e9953563a3c39e8e51a
 - [ ] MPU-6050配線確認
 - [ ] I2C通信確認
 - [ ] 加速度値取得
